@@ -1,0 +1,9 @@
+{
+  "appId": "com.crazywhale.world",
+  "appName": "疯狂鲸世界",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}

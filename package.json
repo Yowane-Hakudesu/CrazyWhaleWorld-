@@ -1,0 +1,15 @@
+{
+  "name": "crazy-whale-world",
+  "version": "1.0.0",
+  "description": "疯狂鲸世界🐋 - 2D 海洋吞噬与双 Boss 争霸小游戏",
+  "scripts": {
+    "sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}
